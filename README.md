@@ -21,13 +21,17 @@ La carpeta principal con 3 supcarpetas(reports/ tests/ Utils/).
 -----
 Despues de clonar el repositorio se tiene que preparar el entorno virtuañ.
 Se instala lo siguiente.
-python -m venv venv
-venv\Scripts\activate   # Si estas usando Windows
-y despues instalas las dependencias 
+//python -m venv venv//.
+
+//venv\Scripts\activate   # Si estas usando Windows
+y despues instalas las dependencias
+
+
 pip install -r requirements.txt
 
 -----
 Para ejecutar el test usas
 pytest -v
+
 y para generar el reporte ne html
 pytest -v --html=reports/reporte.html
